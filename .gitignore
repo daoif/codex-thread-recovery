@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Local Codex data and generated recovery outputs must never be published.
+.codex/
+state_*.sqlite
+*.sqlite
+*.sqlite-*
+session_index.jsonl
+sessions/
+archived_sessions/
+rollout-*.jsonl
+*.jsonl
+thread-handoff*.md
+*.log
+*.tmp
+
+# Local/editor/build artifacts.
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+dist/
+build/
+*.zip
+*.tar.gz

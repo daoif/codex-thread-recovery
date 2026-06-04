@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Thread Recovery"
+  short_description: "读取旧 Codex 会话摘要、定向末尾窗口和安全续接证据"
+  default_prompt: "读取指定旧 Codex 会话，评估上下文体量，跳过低信息量续接语，输出定向末尾交接窗口和可继续工作的摘要。"
